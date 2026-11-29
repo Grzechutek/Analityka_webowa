@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Groomexpol – Bezstresowe strzyżenie i pielęgnacja psów (Kraków, Podgórze)</title>
+    <link rel="stylesheet" href="style.css?v=5" />
+  </head>
+  <body>
+    <!-- NAGŁÓWEK STRONY -->
+    <header>
+      <div class="logo">Groomexpol</div>
+      <a href="tel:123456789" class="contact">📞 Zadzwoń: 123 456 789</a>
+    </header>
+
+    <!-- GŁÓWNA ZAWARTOŚĆ -->
+    <main>
+      <!-- 1. SEKCJA HERO -->
+      <section id="hero">
+        <div class="hero-content">
+          <h1>Groomexpol – Twój sposób na pięknego i zadbanego psa.</h1>
+          <p>
+            Profesjonalne strzyżenie każdego psa. Dowiedz się o naszych wolnych
+            terminach.
+          </p>
+
+          <!-- CTA prowadzące do formularza -->
+          <a 
+            href="#rezerwacja" 
+            id="cta-hero" 
+            data-cta-location="hero"
+            class="cta-button"
+          >
+          Sprawdź terminy – zarezerwuj wizytę</a
+          >
+
+        </div>
+        <div class="hero-image">
+          <img
+            src="assets/husky.png"
+            alt="Zadbane psy rasy husky po pielęgnacji w salonie Groomexpol"
+          />
+        </div>
+      </section>
+
+      <!-- 2. SEKCJA OFERTY I CENNIKA -->
+      <section id="cennik">
+        <h2>Przejrzysty cennik (bez ukrytych dopłat)</h2>
+
+        <div class="pricing-packages">
+          <article class="package">
+            <h3>Mały Pies (do 10 kg)</h3>
+            <p class="price">od 210 zł</p>
+            <p class="package-desc">Pełen pakiet + kąpiel</p>
+          </article>
+
+          <article class="package">
+            <h3>Średni Pies (10 – 25 kg)</h3>
+            <p class="price">od 250 zł</p>
+            <p class="package-desc">Pełen pakiet + kąpiel</p>
+          </article>
+
+          <article class="package">
+            <h3>Duży Pies (powyżej 25 kg)</h3>
+            <p class="price">od 300 zł</p>
+            <p class="package-desc">Pełen pakiet + kąpiel</p>
+          </article>
+        </div>
+
+        <p class="discount">🎁 Odbierz -15% zniżki na pierwszą wizytę</p>
+
+        <div class="offer-cta">
+        <a
+      href="#rezerwacja"
+      id="cta-oferta"
+      data-cta-location="oferta"
+      class="cta-button"
+    >
+      Sprawdź terminy – zarezerwuj wizytę
+    </a>
+        </div>
+      </section>
+
+      <!-- 3. SEKCJA GWARANCJI I BEZPIECZEŃSTWA -->
+      <section id="gwarancja">
+        <h2>Twój pies będzie u nas w 100% bezpieczny</h2>
+
+        <ul class="trust-features">
+          <li>🚫 Brak klatek</li>
+          <li>❤️ Bez uspokajaczy</li>
+          <li>⭐ Ocena 4.9/5 w Google</li>
+        </ul>
+      </section>
+
+      <!-- 4. SEKCJA FORMULARZA REZERWACJI (FORMULARZ PO LEWEJ, MAPA PO PRAWEJ, GOLDEN POD NIMI W OSOBNYM POLU) -->
+      <section id="rezerwacja">
+        <div class="reservation-wrapper">
+          <div class="form-container">
+            <h2>Zarezerwuj wstępny termin</h2>
+            <p class="form-subtitle">
+              Wypełnij 4 pola, a oddzwonimy do Ciebie w 15 minut!
+            </p>
+
+            <form id="lead-form" action="#" method="POST" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="imie">Imię</label>
+                  <input
+                    type="text"
+                    id="imie"
+                    name="imie"
+                    placeholder="np. Anna"
+                    autocomplete="given-name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="telefon">Telefon</label>
+                  <input
+                    type="tel"
+                    id="telefon"
+                    name="telefon"
+                    placeholder="np. 600 123 456"
+                    autocomplete="tel"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="wielkosc_psa">Wielkość psa</label>
+                  <select id="wielkosc_psa" name="wielkosc_psa" required>
+                    <option value="" disabled selected>
+                      Wybierz wielkość...
+                    </option>
+                    <option value="maly">Mały (do 10 kg)</option>
+                    <option value="sredni">Średni (10 – 25 kg)</option>
+                    <option value="duzy">Duży (powyżej 25 kg)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="preferowany_dzien">Preferowany dzień wizyty</label>
+                  <input
+                    type="date"
+                    id="preferowany_dzien"
+                    name="preferowany_dzien"
+                    required
+                  />
+                </div>
+              </div>
+
+              <button type="submit" id="btn-submit">
+                Wyślij i czekaj na telefon
+              </button>
+
+              <div
+                id="form-message"
+                class="form-message"
+                aria-live="polite"
+              ></div>
+            </form>
+          </div>
+
+          <figure class="map-card">
+            <img
+              src="assets/mapa.png"
+              alt="Mapa dojazdu do salonu Groomexpol – Kraków, Podgórze"
+            />
+            <figcaption>📍 Groomexpol – Kraków, Podgórze</figcaption>
+          </figure>
+        </div>
+
+        <!-- OSOBNE POLE POD FORMULARZEM I MAPĄ NA ZDJĘCIE GOLDEN.AVIF -->
+        <div class="golden-box">
+          <figure class="golden-figure">
+            <img
+              src="assets/golden.avif"
+              alt="Zadowolony golden retriever – pielęgnacja psów w Groomexpol"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. PASEK OPINII Z GOOGLE (POD FORMULARZEM) -->
+      <section id="opinie-google" aria-label="Opinie klientów z Google">
+        <div class="google-reviews-bar">
+          <div class="google-summary">
+            <div class="google-badge" aria-hidden="true">G</div>
+            <div class="google-summary-text">
+              <div class="google-rating-line">
+                <strong>4.9 / 5</strong>
+                <span class="stars" aria-label="Ocena 4.9 na 5 gwiazdek"
+                  >★★★★★</span
+                >
+              </div>
+              <span>Opinie w Google</span>
+            </div>
+          </div>
+
+          <div class="google-reviews-track">
+            <article class="google-review-card">
+              <div class="review-header">
+                <span class="review-author">Opinia Google #1</span>
+                <span class="stars" aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-placeholder">
+                Miejsce na wyświetlenie opinii klienta pobranej z wizytówki
+                Google.
+              </p>
+            </article>
+
+            <article class="google-review-card">
+              <div class="review-header">
+                <span class="review-author">Opinia Google #2</span>
+                <span class="stars" aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-placeholder">
+                Miejsce na wyświetlenie opinii klienta pobranej z wizytówki
+                Google.
+              </p>
+            </article>
+
+            <article class="google-review-card">
+              <div class="review-header">
+                <span class="review-author">Opinia Google #3</span>
+                <span class="stars" aria-hidden="true">★★★★★</span>
+              </div>
+              <p class="review-placeholder">
+                Miejsce na wyświetlenie opinii klienta pobranej z wizytówki
+                Google.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- STOPKA -->
+    <footer>
+      <p>© 2026 Groomexpol Kraków, Podgórze. Przykładowa strona na zajęcia.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
